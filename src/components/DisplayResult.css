@@ -1,0 +1,20 @@
+.display-result-container {
+  margin-top: 20px;
+  min-height: 40px; /* To prevent layout shift when error/age appears */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-weight: bold;
+  text-align: center;
+}
+
+.age-result {
+  color: #2e7d32;
+  font-weight: bold;
+  font-size: 1.2em;
+  text-align: center;
+}
